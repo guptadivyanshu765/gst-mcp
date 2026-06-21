@@ -71,7 +71,7 @@ This server exposes 3 tools that Claude can call on your behalf:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/divyanshugupta/gst-mcp.git
+git clone https://github.com/guptadivyanshu765/gst-mcp.git
 cd gst-mcp
 ```
 
@@ -227,7 +227,7 @@ Then use the wrapper in your Claude Desktop config:
 {
   "mcpServers": {
     "gst-mcp": {
-      "command": "/Users/divyanshugupta/gst-mcp-server.sh"
+      "command": "/Users/guptadivyanshu765/gst-mcp-server.sh"
     }
   }
 }
@@ -238,7 +238,7 @@ Then use the wrapper in your Claude Desktop config:
 Run the inspector using the wrapper script to avoid path-splitting issues:
 
 ```bash
-npx @modelcontextprotocol/inspector /Users/divyanshugupta/gst-mcp-server.sh
+npx @modelcontextprotocol/inspector /Users/guptadivyanshu765/gst-mcp-server.sh
 ```
 
 ---

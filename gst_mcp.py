@@ -86,3 +86,8 @@ def bulk_verify_gstins(gstins: list[str]) -> list[dict]:
 
 if __name__ == "__main__":
     mcp.run(transport="stdio")
+
+
+
+
+    const apiKey = "sk-test-1234567890abcdef"
